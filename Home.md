@@ -1,1 +1,6 @@
-Welcome to the connect-your-tribe-squad-page wiki!
+Welcome to the connect-your-tribe-squad-page wiki! In deze wiki leg ik mijn werkproces vast van de squad-page. Bij deze opdracht werk ik samen met klasgenoten en ontwerpen we Squad-page met node en data uit de [whois.fdnd.nl](https://whois.fdnd.nl/) API.
+
+**Teamgenoten:**
+* [Abeer](https://github.com/Abeeryu);
+* [Jason](https://github.com/Jason2426);
+* Patrick.
