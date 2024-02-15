@@ -4,3 +4,5 @@ Welcome to the connect-your-tribe-squad-page wiki! In deze wiki leg ik mijn werk
 * [Abeer](https://github.com/Abeeryu);
 * [Jason](https://github.com/Jason2426);
 * Patrick.
+
+**Wiki-pagina's:**
