@@ -6,3 +6,4 @@ Welcome to the connect-your-tribe-squad-page wiki! In deze wiki leg ik mijn werk
 * Patrick.
 
 **Wiki-pagina's:**
+* [Week 2;](https://github.com/lisavanmansom/connect-your-tribe-squad-page/wiki/2.-Week%E2%80%902-(12-02-2024%E2%80%903-03-2024))
